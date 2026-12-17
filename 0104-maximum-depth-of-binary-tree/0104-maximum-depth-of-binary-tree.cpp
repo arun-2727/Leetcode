@@ -10,24 +10,18 @@
  * };
  */
 class Solution {
+    int dfs(TreeNode* root)
+    {
+        if(!root)
+        {
+            return 0;
+        }
+        int l=dfs(root->left);
+        int r=dfs(root->right);
+        return 1+max(l,r);
+    }
 public:
     int maxDepth(TreeNode* root) {
-        int d=0;
-        queue<TreeNode*>q;
-        if(!root)return 0;
-        q.push(root);
-        while(!q.empty())
-        {
-            int s=q.size();
-            for(int i=0;i<s;i++)
-            {
-                TreeNode* node=q.front();
-                q.pop();
-                if(node->left)q.push(node->left);
-                if(node->right)q.push(node->right);
-            }
-            d++;
-        }
-        return d;
+        return dfs(root);
     }
 };

@@ -10,27 +10,19 @@
  * };
  */
 class Solution {
-    int height(TreeNode* root)
+    int height(TreeNode* root,int& mx)
     {
         if(root==NULL)return 0;
-        int l=height(root->left);
-        int r=height(root->right);
+        int l=height(root->left,mx);
+        int r=height(root->right,mx);
+        mx=max(mx,l+r);
         return 1+max(l,r);
     }
-    int mx=INT_MIN;
-    int solve(TreeNode* root)
-    {
-        if(root==NULL)return 0;
-        int left=height(root->left);
-        int right=height(root->right);
-
-        mx=max(mx,left+right);
-        solve(root->left);
-        solve(root->right);
-        return mx;
-    }
+    
 public:
     int diameterOfBinaryTree(TreeNode* root) {
-        return solve(root);
+        int mx=0;
+        int h=height(root,mx);
+        return mx;
     }
 };

@@ -10,17 +10,22 @@
  * };
  */
 class Solution {
-    bool solve(TreeNode* p,TreeNode* q)
-    {
-        if(!p && !q)return true;
-        if(!p || !q)return false;
-        if(p->val!=q->val)return false;
-        bool l=solve(p->left,q->right);
-        bool r=solve(p->right,q->left);
-        return l&&r;
-    }
+   
 public:
     bool isSymmetric(TreeNode* root) {
-        return solve(root->left,root->right);
+        queue<pair<TreeNode*,TreeNode*>>q;
+        q.push({root->left,root->right});
+        while(!q.empty())
+        {
+            TreeNode* l=q.front().first;
+            TreeNode* r=q.front().second;
+            q.pop();
+            if(!l && !r)continue;
+            if(!l || !r)return false;
+            if(l->val!=r->val)return false;
+            q.push({l->left,r->right});
+            q.push({l->right,r->left});
+        }
+        return true;
     }
 };

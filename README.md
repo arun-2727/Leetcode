@@ -8,10 +8,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1254-number-of-closed-islands](https://github.com/arun-2727/Leetcode/tree/master/1254-number-of-closed-islands) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/arun-2727/Leetcode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3668-restore-finishing-order](https://github.com/arun-2727/Leetcode/tree/master/3668-restore-finishing-order) |
+| [3842-toggle-light-bulbs](https://github.com/arun-2727/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [3668-restore-finishing-order](https://github.com/arun-2727/Leetcode/tree/master/3668-restore-finishing-order) |
+| [3842-toggle-light-bulbs](https://github.com/arun-2727/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -110,4 +112,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/arun-2727/Leetcode/tree/master/0124-binary-tree-maximum-path-sum) |
+## Sorting
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/arun-2727/Leetcode/tree/master/3842-toggle-light-bulbs) |
+## Simulation
+|  |
+| ------- |
+| [3842-toggle-light-bulbs](https://github.com/arun-2727/Leetcode/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
